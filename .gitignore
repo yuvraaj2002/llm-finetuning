@@ -1,0 +1,25 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local datasets and training artifacts
+data/
+datasets/
+checkpoints/
+outputs/
+runs/
+wandb/
+*.safetensors
+*.gguf
+
+# macOS
+.DS_Store
