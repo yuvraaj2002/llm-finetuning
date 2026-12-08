@@ -1,4 +1,4 @@
-![LLM fine-tuning: flowing neural paths converging into a focused structure](assets/llm-finetuning-banner.png)
+![LLM fine-tuning: apricot light focused through adjustable terracotta panels](assets/llm-finetuning-banner.png)
 
 # LLM Fine-tuning
 
